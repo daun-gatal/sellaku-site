@@ -171,12 +171,13 @@ h1 .serif { font-size: 1.08em; color: var(--accent); }
 
 .stage { position: relative; height: 480px; }
 .stage .ad { position: absolute; width: 230px; border-radius: 18px; box-shadow: var(--shadow); }
-.stage .ad-back { left: 46%; top: 10px; transform: rotate(6deg); }
-.stage .ad-front { left: 14%; top: 50px; transform: rotate(-4deg); }
+.stage .ad-back { left: 6%; top: 6px; width: 200px; transform: rotate(-5deg); }
+.stage .ad-front { left: 38%; top: 34px; width: 246px; transform: rotate(3deg); }
 .bubble { position: absolute; font-size: 14px; font-weight: 700; padding: 9px 14px; border-radius: 14px; box-shadow: var(--shadow); white-space: nowrap; }
-.bubble-chat { background: var(--surface); border: 1px solid var(--border); left: 0; top: 250px; border-bottom-left-radius: 4px; }
-.bubble-held { background: var(--attention-soft); color: var(--on-attention-soft); right: 0; top: 330px; }
-.bubble-paid { background: var(--accent-soft); color: var(--on-accent-soft); right: 4%; top: 410px; }
+.bubble-photo { background: var(--ink); color: var(--on-ink); left: 0; top: 0; }
+.bubble-chat { background: var(--surface); border: 1px solid var(--border); right: 0; top: 14px; border-bottom-right-radius: 4px; }
+.bubble-held { background: var(--attention-soft); color: var(--on-attention-soft); left: 0; top: 392px; }
+.bubble-paid { background: var(--accent-soft); color: var(--on-accent-soft); right: 0; top: 448px; }
 
 /* Phone */
 .phone { width: min(280px, 100%); border: 7px solid var(--bezel); border-radius: 32px; overflow: hidden; background: var(--surface); box-shadow: var(--shadow); }
@@ -374,12 +375,10 @@ td:first-child { color: var(--text); font-weight: 600; }
   .split .phone, .real-grid .phone-col { justify-self: center; }
   .real-grid .phone-col { order: 2; }
   .stage { height: 420px; max-width: 420px; width: 100%; margin-inline: auto; }
-  .stage .ad { width: 190px; }
-  .stage .ad-front { left: 6%; }
-  .stage .ad-back { left: auto; right: 0; }
-  .bubble-chat { top: 230px; }
-  .bubble-held { top: 300px; }
-  .bubble-paid { top: 368px; right: 0; }
+  .stage .ad-back { left: 2%; width: 158px; }
+  .stage .ad-front { left: auto; right: 2%; top: 26px; width: 194px; }
+  .bubble-held { top: 340px; }
+  .bubble-paid { top: 380px; }
   .facts { grid-template-columns: 1fr 1fr; }
   .ticks, .trio, .faq { grid-template-columns: 1fr; }
   .phones { justify-content: center; }
