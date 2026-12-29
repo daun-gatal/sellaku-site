@@ -99,15 +99,15 @@ const STORIES = [
 ];
 
 const STEP_SHOTS = [
-  ["/assets/screens/today.jpg?v=20261228-1", "SnapSL Today screen with Snap an item and Batch drop", "Layar Hari ini di SnapSL dengan tombol foto barang dan drop banyak"],
-  ["/assets/screens/details.jpg?v=20261228-1", "SnapSL Check details screen: the product is outlined in the photo, and the title and price are filled in", "Layar Cek detail di SnapSL: produk ditandai di foto, nama dan harga sudah terisi"],
-  ["/assets/screens/takes.jpg?v=20261228-1", "SnapSL Make ad screen: the finished ad with a row of five takes under it, and Share at the top", "Layar Buat iklan di SnapSL: iklan jadi dengan lima versi di bawahnya, tombol bagikan di atas"],
+  ["/assets/screens/today.jpg?v=20261229-1", "SnapSL Today screen with Snap an item and Batch drop", "Layar Hari ini di SnapSL dengan tombol foto barang dan drop banyak"],
+  ["/assets/screens/details.jpg?v=20261229-1", "SnapSL Check details screen: the product is outlined in the photo, and the title and price are filled in", "Layar Cek detail di SnapSL: produk ditandai di foto, nama dan harga sudah terisi"],
+  ["/assets/screens/takes.jpg?v=20261229-1", "SnapSL Make ad screen: the finished ad with a row of five takes under it, and Share at the top", "Layar Buat iklan di SnapSL: iklan jadi dengan lima versi di bawahnya, tombol bagikan di atas"],
 ];
 
 const STAGES = {
   en: [
     { tag: "Keep · held until Sat 21:00", tone: "warn", next: "Send the invoice",
-      note: "Dita said keep first. The jacket is held for her, so nobody else can take it.",
+      note: "Dita said keep first. The jacket is held, so nobody else can take it. Send a hold note or the invoice.",
       lines: [["Work jacket", "Rp 340.000"], ["Shipping, buyer pays", "Rp 12.500"], ["Total", "Rp 352.500", "total"]] },
     { tag: "Invoice sent", tone: "", next: "Buyer paid a DP",
       note: "One tap sends the invoice on WhatsApp, with your saved bank details or QRIS.",
@@ -121,7 +121,7 @@ const STAGES = {
   ],
   id: [
     { tag: "Keep · ditahan sampai Sab 21:00", tone: "warn", next: "Kirim tagihan",
-      note: "Dita keep duluan. Jaketnya ditahan untuk dia, jadi tidak bisa diambil orang lain.",
+      note: "Dita keep duluan. Jaketnya ditahan, jadi tidak bisa diambil orang lain. Kirim pesan keep atau tagihan.",
       lines: [["Jaket kerja", "Rp 340.000"], ["Ongkir, dibayar pembeli", "Rp 12.500"], ["Total", "Rp 352.500", "total"]] },
     { tag: "Tagihan terkirim", tone: "", next: "Pembeli bayar DP",
       note: "Satu ketukan mengirim tagihan lewat WhatsApp, lengkap dengan rekening atau QRIS-mu.",
@@ -138,7 +138,8 @@ const STAGES = {
 /* Each row: job, with AI, without AI, and whether the job is lost without AI. */
 const AI_ROWS = {
   en: [
-    ["Name, category, price idea", "AI reads your photos and fills them in.", "You type the name and price. The phone fills in the rest.", false],
+    ["Name, category, price idea", "AI reads your photos, fills in the name and category and offers a price to tap.", "You type the name and price. The phone fills in the rest.", false],
+    ["Questions buyers ask", "AI picks which matter for this item. You answer.", "The phone asks in its own order. You answer.", false],
     ["Finding your product", "AI says where it is. Your phone cuts it out.", "The phone marks the biggest thing near the centre. Tap to change it.", false],
     ["The ad, and its takes", "Planned by AI from your photos.", "Planned on your phone. An ad always comes out.", false],
     ["Cutout, video, slides, music", "Made on your phone.", "Made on your phone.", false],
@@ -147,10 +148,12 @@ const AI_ROWS = {
     ["From my design", "AI reads up to 3 of your own designs.", "Rests until AI is back. Every vibe and dial still works.", true],
     ["Enhance", "AI suggests changes. You pick.", "Rests until AI is back. Remix and editing by hand still work.", true],
     ["New scene", "7 a week, 3 a day at most.", "Rests until AI is back. Your real photo is used.", true],
-    ["Orders, stock, money", "On your phone.", "On your phone.", false],
+    ["Orders, reminders, stock, money", "On your phone.", "On your phone.", false],
+    ["Price drop, Sold post, available list", "On your phone.", "On your phone.", false],
   ],
   id: [
-    ["Nama, kategori, saran harga", "AI membaca fotomu dan mengisinya.", "Kamu ketik nama dan harga. HP mengisi sisanya.", false],
+    ["Nama, kategori, saran harga", "AI membaca fotomu, mengisi nama dan kategori, dan menawarkan harga untuk diketuk.", "Kamu ketik nama dan harga. HP mengisi sisanya.", false],
+    ["Pertanyaan pembeli", "AI memilih yang penting untuk barang ini. Kamu yang jawab.", "HP menanyakan sesuai urutannya sendiri. Kamu yang jawab.", false],
     ["Menemukan produkmu", "AI menunjukkan letaknya. HP yang memotongnya.", "HP menandai benda terbesar di tengah. Ketuk untuk mengubahnya.", false],
     ["Iklan dan versinya", "Dirancang AI dari fotomu.", "Dirancang di HP-mu. Iklan selalu jadi.", false],
     ["Cutout, video, slide, musik", "Dibuat di HP-mu.", "Dibuat di HP-mu.", false],
@@ -159,7 +162,8 @@ const AI_ROWS = {
     ["Dari desainku", "AI membaca sampai 3 desain milikmu sendiri.", "Istirahat sampai AI kembali. Semua vibe dan pengaturan tetap jalan.", true],
     ["Poles", "AI memberi saran. Kamu yang memilih.", "Istirahat sampai AI kembali. Acak lagi dan edit tangan tetap jalan.", true],
     ["Latar baru", "7 seminggu, paling banyak 3 sehari.", "Istirahat sampai AI kembali. Foto aslimu yang dipakai.", true],
-    ["Pesanan, stok, uang", "Di HP-mu.", "Di HP-mu.", false],
+    ["Pesanan, pengingat, stok, uang", "Di HP-mu.", "Di HP-mu.", false],
+    ["Turun harga, post Laku, daftar ready", "Di HP-mu.", "Di HP-mu.", false],
   ],
 };
 
@@ -172,7 +176,7 @@ const UI = {
     seasonal: "Muncul menjelang tanggalnya. Acak dan AI tidak pernah memilihnya.", search: "Cari nama", take: "Versi {n} dari 5: {v}", scene: "Adegan {n} dari {t}: {s}" },
 };
 
-const ASSET_VER = "20261228-1";
+const ASSET_VER = "20261229-1";
 /* The address decides the language: / is English, /id/ is Indonesian. */
 const state = { lang: document.documentElement.lang === "id" ? "id" : "en", step: 0, stage: 0, ai: "on", ad: 0, vibe: "scrap", group: "looks", query: "", takes: 0, take: 0, shuffled: false, recent: [], story: "count" };
 const $ = (id) => document.getElementById(id);

@@ -52,7 +52,7 @@ def build(page, path):
     head = swap(head, 'og:locale:alternate" content="id_ID"', 'og:locale:alternate" content="en_US"', page)
     head = swap(head, "/assets/share/en.jpg", "/assets/share/id.jpg", page)
     # Ads with words in them have one picture per language.
-    body = body.replace("/assets/ads/croissant-en.webp", "/assets/ads/croissant-id.webp")
+    body = re.sub(r"(/assets/(?:ads|screens)/[a-z-]+)-en\.webp", r"\1-id.webp", body)
     title = re.search(r"<title>(.*?)</title>", head)[1]
     if title not in WORDS["meta"].values():
         sys.exit(f"{page}: the title has no Indonesian version in i18n/id.json")
