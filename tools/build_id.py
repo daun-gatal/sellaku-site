@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-HOST = "https://snapsl.dglabs-ai.dev"
+HOST = "https://sellaku.dglabs-ai.dev"
 PAGES = {"index.html": "/", "beta/index.html": "/beta/", "privacy/index.html": "/privacy/"}
 WORDS = json.loads((ROOT / "i18n/id.json").read_text(encoding="utf-8"))
 NOTE = "<!-- Written by tools/build_id.py. Edit the English page or i18n/id.json. -->\n"

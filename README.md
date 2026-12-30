@@ -1,6 +1,6 @@
-# SnapSL Landing, Beta & Privacy Policy Site
+# Sellaku Landing, Beta & Privacy Policy Site
 
-Public static site for **SnapSL** (`https://snapsl.dglabs-ai.dev`, `/beta` and `/privacy`), deployed automatically to GitHub Pages on every push to `main`.
+Public static site for **Sellaku** (`https://sellaku.dglabs-ai.dev`, `/beta` and `/privacy`), deployed automatically to GitHub Pages on every push to `main`.
 
 - Plain files: `index.html`, `beta/index.html`, `privacy/index.html`, one `styles.css`, one `app.js`, and `theme.js` (applies a saved theme and language choice before paint).
 - Each language has its own address, so search engines can list both: English at `/`, Indonesian at `/id/`. English text lives in the HTML. Indonesian lives in `i18n/id.json`, keyed by `data-i18n`; text that script draws has both languages in `app.js`.
