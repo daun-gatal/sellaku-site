@@ -99,9 +99,9 @@ const STORIES = [
 ];
 
 const STEP_SHOTS = [
-  ["/assets/screens/today.jpg?v=20261230-2", "Sellaku Today screen with Snap an item and Batch drop", "Layar Hari ini di Sellaku dengan tombol foto barang dan drop banyak"],
-  ["/assets/screens/details.jpg?v=20261230-2", "Sellaku Check details screen: the product is outlined in the photo, and the title and price are filled in", "Layar Cek detail di Sellaku: produk ditandai di foto, nama dan harga sudah terisi"],
-  ["/assets/screens/takes.jpg?v=20261230-2", "Sellaku Make ad screen: the finished ad with a row of five takes under it, and Share at the top", "Layar Buat iklan di Sellaku: iklan jadi dengan lima versi di bawahnya, tombol bagikan di atas"],
+  ["/assets/screens/today.jpg?v=20261230-3", "Sellaku Today screen with Snap an item and Batch drop", "Layar Hari ini di Sellaku dengan tombol foto barang dan drop banyak"],
+  ["/assets/screens/details.jpg?v=20261230-3", "Sellaku Check details screen: the product is outlined in the photo, and the title and price are filled in", "Layar Cek detail di Sellaku: produk ditandai di foto, nama dan harga sudah terisi"],
+  ["/assets/screens/takes.jpg?v=20261230-3", "Sellaku Make ad screen: the finished ad with a row of five takes under it, and Share at the top", "Layar Buat iklan di Sellaku: iklan jadi dengan lima versi di bawahnya, tombol bagikan di atas"],
 ];
 
 const STAGES = {
@@ -176,7 +176,7 @@ const UI = {
     seasonal: "Muncul menjelang tanggalnya. Acak dan AI tidak pernah memilihnya.", search: "Cari nama", take: "Versi {n} dari 5: {v}", scene: "Adegan {n} dari {t}: {s}" },
 };
 
-const ASSET_VER = "20261230-2";
+const ASSET_VER = "20261230-3";
 /* The address decides the language: / is English, /id/ is Indonesian. */
 const state = { lang: document.documentElement.lang === "id" ? "id" : "en", step: 0, stage: 0, ai: "on", ad: 0, vibe: "scrap", group: "looks", query: "", takes: 0, take: 0, shuffled: false, recent: [], story: "count" };
 const $ = (id) => document.getElementById(id);
