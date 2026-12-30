@@ -9,7 +9,7 @@
     "Turn a product photo into an ad that answers what buyers ask, follow every keep until it is paid or released, and keep stock selling. Free, no account.": "Ubah foto produk jadi iklan yang menjawab pertanyaan pembeli, pantau tiap keep sampai lunas atau dilepas, dan bikin stok laku lagi. Gratis, tanpa akun."
   },
   "attrs": {
-    "Google Play showing SnapSL: Product Ads & Stock (Early Access) with an Install button": "Google Play menampilkan SnapSL: Product Ads & Stock (Early Access) dengan tombol Install",
+    "Google Play showing Sellaku: Product Ads & Stock (Early Access) with an Open button": "Google Play menampilkan Sellaku: Product Ads & Stock (Early Access) dengan tombol Open",
     "PayPal QR code to support Sellaku": "Kode QR PayPal untuk mendukung Sellaku",
     "The finished ad Sellaku made from that photo: Croissant matcha, Rp 52k": "Iklan jadi buatan Sellaku dari foto itu: Croissant matcha, Rp 52 ribu",
     "Phone photo of a cheese croissant and an iced matcha on a cafe table": "Foto HP croissant keju dan es matcha di meja kafe",
@@ -229,7 +229,7 @@
     "b3T": "Pasang dan jangan dihapus selama 14 hari",
     "b3D": "Google baru mengizinkan rilis publik setelah penguji memasang aplikasi 14 hari berturut-turut. Tetap terpasang adalah bantuan terbesar.",
     "b3C": "Unduh di Google Play",
-    "b3N": "Ini tampilan Google Play setelah undanganmu aktif. Pemberitahuan bahwa aplikasi masih dikembangkan itu wajar untuk akses awal. Kalau masih tertulis nama lama, SnapSL, itu aplikasi yang sama.",
+    "b3N": "Ini tampilan Google Play setelah aplikasinya terpasang. Sebelum itu, yang muncul tombol Install. Pemberitahuan akses awal itu wajar selama masa uji. Kalau masih tertulis nama lama, SnapSL, itu aplikasi yang sama.",
     "bTryT": "Yang bisa dicoba",
     "bTry1": "Foto satu barang dengan benda lain di sekitarnya. Sellaku menandai yang benar? Kalau tidak, ketuk barangnya.",
     "bTry2": "Jawab pertanyaan Pembeli akan tanya, buat iklannya dan lihat lima versinya. Ketuk Lainnya, atau geser iklannya.",
