@@ -230,8 +230,6 @@ h1 .serif { font-size: 1.08em; color: var(--accent); }
 .take[aria-pressed="true"] { border-color: var(--accent); }
 .search { width: 100%; font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 11px 14px; margin-bottom: 14px; }
 .search::placeholder { color: var(--muted); }
-.sub-h { font-size: 24px; font-weight: 800; margin-top: 44px; }
-.sub-p { color: var(--muted); font-size: 17px; margin-top: 8px; max-width: 640px; }
 
 /* Looks: one item in 60 vibes */
 .looks-grid { display: grid; grid-template-columns: 270px 1fr; gap: 40px; align-items: start; }
