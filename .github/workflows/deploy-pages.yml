@@ -1,4 +1,4 @@
-name: Deploy SnapSL Site to GitHub Pages
+name: Deploy Sellaku Site to GitHub Pages
 
 on:
   push:

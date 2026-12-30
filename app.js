@@ -1,4 +1,4 @@
-/* SnapSL site. Page text lives in the HTML. This file holds only what script draws, in both languages. */
+/* Sellaku site. Page text lives in the HTML. This file holds only what script draws, in both languages. */
 
 /* Content that script draws, in both languages. */
 const ADS = [
@@ -99,9 +99,9 @@ const STORIES = [
 ];
 
 const STEP_SHOTS = [
-  ["/assets/screens/today.jpg?v=20261230-1", "SnapSL Today screen with Snap an item and Batch drop", "Layar Hari ini di SnapSL dengan tombol foto barang dan drop banyak"],
-  ["/assets/screens/details.jpg?v=20261230-1", "SnapSL Check details screen: the product is outlined in the photo, and the title and price are filled in", "Layar Cek detail di SnapSL: produk ditandai di foto, nama dan harga sudah terisi"],
-  ["/assets/screens/takes.jpg?v=20261230-1", "SnapSL Make ad screen: the finished ad with a row of five takes under it, and Share at the top", "Layar Buat iklan di SnapSL: iklan jadi dengan lima versi di bawahnya, tombol bagikan di atas"],
+  ["/assets/screens/today.jpg?v=20261230-2", "Sellaku Today screen with Snap an item and Batch drop", "Layar Hari ini di Sellaku dengan tombol foto barang dan drop banyak"],
+  ["/assets/screens/details.jpg?v=20261230-2", "Sellaku Check details screen: the product is outlined in the photo, and the title and price are filled in", "Layar Cek detail di Sellaku: produk ditandai di foto, nama dan harga sudah terisi"],
+  ["/assets/screens/takes.jpg?v=20261230-2", "Sellaku Make ad screen: the finished ad with a row of five takes under it, and Share at the top", "Layar Buat iklan di Sellaku: iklan jadi dengan lima versi di bawahnya, tombol bagikan di atas"],
 ];
 
 const STAGES = {
@@ -176,7 +176,7 @@ const UI = {
     seasonal: "Muncul menjelang tanggalnya. Acak dan AI tidak pernah memilihnya.", search: "Cari nama", take: "Versi {n} dari 5: {v}", scene: "Adegan {n} dari {t}: {s}" },
 };
 
-const ASSET_VER = "20261230-1";
+const ASSET_VER = "20261230-2";
 /* The address decides the language: / is English, /id/ is Indonesian. */
 const state = { lang: document.documentElement.lang === "id" ? "id" : "en", step: 0, stage: 0, ai: "on", ad: 0, vibe: "scrap", group: "looks", query: "", takes: 0, take: 0, shuffled: false, recent: [], story: "count" };
 const $ = (id) => document.getElementById(id);
@@ -430,14 +430,14 @@ function renderAll() {
 
 /* Remember a language the visitor picked; theme.js uses it on the next visit. */
 all("[data-lang]").forEach((a) => ["click", "auxclick"].forEach((type) => a.addEventListener(type, () => {
-  try { localStorage.setItem("snapsl-lang", a.dataset.lang); } catch (_) { /* storage may be off */ }
+  try { localStorage.setItem("sellaku-lang", a.dataset.lang); } catch (_) { /* storage may be off */ }
 })));
 
 $("themeBtn").addEventListener("click", () => {
   const dark = getComputedStyle(document.documentElement).colorScheme.includes("dark");
   const next = dark ? "light" : "dark";
   document.documentElement.setAttribute("data-theme", next);
-  try { localStorage.setItem("snapsl-theme", next); } catch (_) { /* storage may be off */ }
+  try { localStorage.setItem("sellaku-theme", next); } catch (_) { /* storage may be off */ }
   renderTheme();
 });
 
