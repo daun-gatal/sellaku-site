@@ -1,8 +1,8 @@
-# Sellaku Landing, Beta & Privacy Policy Site
+# Sellaku Landing & Privacy Policy Site
 
-Public static site for **Sellaku** (`https://sellaku.dglabs-ai.dev`, `/beta` and `/privacy`), deployed automatically to GitHub Pages on every push to `main`.
+Public static site for **Sellaku** (`https://sellaku.dglabs-ai.dev` and `/privacy`), deployed automatically to GitHub Pages on every push to `main`.
 
-- Plain files: `index.html`, `beta/index.html`, `privacy/index.html`, one `styles.css`, one `app.js`, and `theme.js` (applies a saved theme and language choice before paint).
+- Plain files: `index.html`, `privacy/index.html`, one `styles.css`, one `app.js`, and `theme.js` (applies a saved theme and language choice before paint).
 - Each language has its own address, so search engines can list both: English at `/`, Indonesian at `/id/`. English text lives in the HTML. Indonesian lives in `i18n/id.json`, keyed by `data-i18n`; text that script draws has both languages in `app.js`.
 - **Never edit `id/` by hand.** Run `python3 tools/build_id.py` after changing an English page or a translation. The deploy stops if `id/` is out of date.
 - A new page also goes into `sitemap.xml` and `PAGES` in `tools/build_id.py`. Update `lastmod` when a page's content changes.

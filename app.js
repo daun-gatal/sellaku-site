@@ -176,7 +176,7 @@ const UI = {
     seasonal: "Muncul menjelang tanggalnya. Acak dan AI tidak pernah memilihnya.", search: "Cari nama", take: "Versi {n} dari 5: {v}", scene: "Adegan {n} dari {t}: {s}" },
 };
 
-const ASSET_VER = "20261231-2";
+const ASSET_VER = "20270102-1";
 /* The address decides the language: / is English, /id/ is Indonesian. */
 const state = { lang: document.documentElement.lang === "id" ? "id" : "en", step: 0, stage: 0, ai: "on", ad: 0, vibe: "scrap", group: "looks", query: "", takes: 0, take: 0, shuffled: false, recent: [], story: "count" };
 const $ = (id) => document.getElementById(id);

@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 HOST = "https://sellaku.dglabs-ai.dev"
-PAGES = {"index.html": "/", "beta/index.html": "/beta/", "privacy/index.html": "/privacy/"}
+PAGES = {"index.html": "/", "privacy/index.html": "/privacy/"}
 WORDS = json.loads((ROOT / "i18n/id.json").read_text(encoding="utf-8"))
 NOTE = "<!-- Written by tools/build_id.py. Edit the English page or i18n/id.json. -->\n"
 
@@ -40,7 +40,7 @@ def build(page, path):
     body = re.sub(r'\b(alt|aria-label|placeholder)="([^"]+)"',
                   lambda m: f'{m[1]}="{look_up("attrs", html.unescape(m[2]), page)}"', body)
     # Links between pages stay in Indonesian; the language switch keeps its own addresses.
-    body = re.sub(r'href="/(?=["#]|beta/|privacy/)(?![^>]*data-lang)', 'href="/id/', body)
+    body = re.sub(r'href="/(?=["#]|privacy/)(?![^>]*data-lang)', 'href="/id/', body)
     body = swap(body, ' aria-current="true">EN', ">EN", page)
     body = swap(body, ">ID</a>", ' aria-current="true">ID</a>', page)
     for old, new in WORDS["meta"].items():
